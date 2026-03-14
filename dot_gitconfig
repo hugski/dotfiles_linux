@@ -1,0 +1,17 @@
+[core]
+    pager = delta
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true    # 支持在 diff 中快速跳转
+    side-by-side = true # 开启侧边栏双列对比
+    line-numbers = true # 显示行号
+    syntax-theme = Monokai Extended # 设置语法高亮主题
+
+[merge]
+    conflictstyle = diff3
+
+[diff]
+    colorMoved = default
