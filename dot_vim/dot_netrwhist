@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =4
+let g:netrw_dirhist_4='/home/ubuntu/app/license'
+let g:netrw_dirhist_3='/home/ubuntu/temp/config'
+let g:netrw_dirhist_2='/home/ubuntu/.config/nvim'
+let g:netrw_dirhist_1='/etc/grub.d'
+let g:netrw_dirhist_0='/home/ubuntu/.local/share'
+let g:netrw_dirhist_9='/home/ubuntu/.local/share/zed'
+let g:netrw_dirhist_8='/home/ubuntu/.local/share/zed/languages'
+let g:netrw_dirhist_7='/home/ubuntu/.local/share/zed/languages/basedpyright'
+let g:netrw_dirhist_6='/etc/configs'
+let g:netrw_dirhist_5='/etc/systemd/user/sockets.target.wants'
